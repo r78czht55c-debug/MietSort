@@ -1,0 +1,16 @@
+{
+  "name": "mietsort",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MietSort: Frontend-Prototyp und schlanke Import-API für Wohnungsanfragen",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "api": "node --disable-warning=ExperimentalWarning server/index.js",
+    "admin": "node --disable-warning=ExperimentalWarning server/cli.js",
+    "build:n8n": "node scripts/build-n8n-workflow.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\""
+  }
+}
