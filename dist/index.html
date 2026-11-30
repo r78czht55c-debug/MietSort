@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#123d35">
-  <title>MietSort – Vermietung strukturiert bearbeiten</title>
-  <meta name="description" content="Mietanfragen strukturiert, nachvollziehbar und phasenweise bearbeiten.">
+  <meta name="theme-color" content="#0b1d4f">
+  <title>MietSort – Wohnungssuche klar sortiert</title>
+  <meta name="description" content="Bewerbungen fließen. Wohnungen finden. Für Vermieter und Mieter – einfach und menschlich.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
@@ -13,12 +13,17 @@
 </head>
 <body>
   <section class="login-screen" id="loginScreen" aria-labelledby="loginTitle">
-    <div class="login-brand"><span class="brand-mark">M</span><span><strong>MietSort</strong><small>Vermietung fair organisiert</small></span></div>
+    <div class="login-brand"><span class="brand-mark" aria-hidden="true">S</span><span><strong>MietSort</strong><small>Wohnungssuche klar sortiert</small></span></div>
     <div class="login-shell">
       <div class="login-intro">
-        <span class="eyebrow">Einfacher für beide Seiten</span>
-        <h1 id="loginTitle">Willkommen bei MietSort.</h1>
-        <p>Weniger Chaos bei der Vermietung. Mehr Überblick und Kontrolle bei der Wohnungssuche.</p>
+        <span class="eyebrow">Einfach für beide Seiten</span>
+        <h1 id="loginTitle">Wohnungssuche.<br>Klar sortiert.</h1>
+        <p>MietSort bringt Vermieter und Mieter auf einer gemeinsamen Strecke zusammen – transparent, fair und ohne Chaos.</p>
+        <div class="sortier-route" aria-hidden="true">
+          <span class="route-building">▥</span>
+          <i></i>
+          <span class="route-home">⌂</span>
+        </div>
         <div class="login-principles">
           <div><span>✓</span><p><strong>Nachvollziehbar</strong><small>Klare Phasen, Aufgaben und Fristen</small></p></div>
           <div><span>✓</span><p><strong>Datensparsam</strong><small>Angaben erst teilen, wenn sie gebraucht werden</small></p></div>
@@ -27,20 +32,24 @@
       </div>
       <div class="login-card">
         <div class="login-card-head">
-          <span class="form-logo">M</span>
-          <h2>Wie möchtest du MietSort nutzen?</h2>
-          <p>Wähle deine Rolle, um den passenden Arbeitsbereich zu öffnen.</p>
+          <span class="form-logo">S</span>
+          <h2>Willkommen zurück</h2>
+          <p>Melde dich an und wähle deinen Bereich.</p>
+        </div>
+        <div class="login-fields">
+          <label><span>E-Mail-Adresse</span><input type="email" value="demo@mietsort.de" aria-label="E-Mail-Adresse"></label>
+          <label><span>Passwort</span><input type="password" value="mietsort" aria-label="Passwort"></label>
         </div>
         <div class="login-role-list">
           <button class="login-role-card" data-login-role="landlord">
             <span class="login-role-icon">⌂</span>
-            <span><strong>Ich vermiete</strong><small>Bewerbungen, Kriterien und Fristen verwalten</small></span>
-            <b>Öffnen</b>
+            <span><strong>Als Vermieter starten</strong><small>Bewerbungen übersichtlich sortieren</small></span>
+            <b>Starten</b>
           </button>
           <button class="login-role-card tenant" data-login-role="tenant">
             <span class="login-role-icon">♙</span>
-            <span><strong>Ich suche eine Wohnung</strong><small>Bewerbungen, Termine und Freigaben im Blick</small></span>
-            <b>Öffnen</b>
+            <span><strong>Als Mieter starten</strong><small>Suchen, bewerben und den Überblick behalten</small></span>
+            <b>Starten</b>
           </button>
         </div>
         <div class="login-demo-note"><span>Demo</span><p>Für diesen Prototyp ist noch kein echtes Benutzerkonto erforderlich.</p></div>
@@ -52,8 +61,8 @@
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
       <a class="brand" href="#" aria-label="MietSort Startseite">
-        <span class="brand-mark">M</span>
-        <span><strong>MietSort</strong><small>Arbeitsname</small></span>
+        <span class="brand-mark">S</span>
+        <span><strong>MietSort</strong><small>Sortierstrom</small></span>
       </a>
 
       <div class="role-switch" aria-label="Rolle auswählen">
@@ -63,11 +72,11 @@
 
       <nav class="main-nav" aria-label="Hauptnavigation">
         <button class="nav-item landlord-nav active" data-view="dashboard"><span>⌂</span> Übersicht</button>
-        <button class="nav-item landlord-nav" data-view="applications"><span>☷</span> Bewerbungen <em id="navCount">0</em></button>
-        <button class="nav-item landlord-nav" data-view="process"><span>◎</span> Prozess & Kriterien</button>
-        <button class="nav-item landlord-nav" data-view="templates"><span>▤</span> Nachrichtenvorlagen</button>
-        <button class="nav-item landlord-nav" data-view="form"><span>↗</span> Bewerbungsformular</button>
-        <button class="nav-item tenant-nav" data-view="tenantDashboard"><span>⌂</span> Meine Übersicht</button>
+        <button class="nav-item landlord-nav" data-view="applications"><span>♙</span> Bewerbungen <em id="navCount">0</em></button>
+        <button class="nav-item landlord-nav" data-view="process"><span>∿</span> Sortierstrom</button>
+        <button class="nav-item landlord-nav" data-view="templates"><span>◯</span> Nachrichten</button>
+        <button class="nav-item landlord-nav" data-view="form"><span>▥</span> Bewerbungsformular</button>
+        <button class="nav-item tenant-nav" data-view="tenantDashboard"><span>⌕</span> Wohnungssuche</button>
         <button class="nav-item tenant-nav" data-view="tenantApplications"><span>▤</span> Meine Bewerbungen <em id="tenantNavCount">3</em></button>
         <button class="nav-item tenant-nav" data-view="tenantTasks"><span>✓</span> Termine & Aufgaben <em id="tenantTaskCount">2</em></button>
         <button class="nav-item tenant-nav" data-view="tenantProfile"><span>♙</span> Mein Profil</button>
@@ -103,24 +112,30 @@
       <section id="dashboardView" class="view active">
         <div class="page-heading">
           <div>
-            <span class="eyebrow">Dienstag, 24. November</span>
-            <h1>Guten Morgen, Eric.</h1>
-            <p>Hier siehst du, was in deiner Vermietung als Nächstes ansteht.</p>
+            <span class="role-pill">Vermieter</span>
+            <h1>Hallo, Eric!</h1>
+            <p>Deine Vermietungen laufen im Sortierstrom.</p>
           </div>
-          <button class="button primary" data-go="form">Testbewerbung anlegen</button>
+          <button class="button secondary" data-go="form">Wohnung hinzufügen</button>
         </div>
 
+        <article class="next-action-banner" data-go="applications">
+          <div class="building-illustration" aria-hidden="true">▥</div>
+          <div><span class="eyebrow">Deine nächste Aktion</span><h2>Neue Bewerbungen für Sonnenallee 142 sortieren</h2><p><strong id="heroApplicationCount">7</strong> Bewerbungen warten auf deine Einschätzung.</p></div>
+          <button class="button primary">Jetzt sortieren</button>
+        </article>
+
         <div class="stat-grid">
-          <article class="stat-card"><div class="stat-icon teal">☷</div><div><span>Bewerbungen</span><strong id="statTotal">0</strong><small id="statNew">0 neue Anfragen</small></div></article>
-          <article class="stat-card"><div class="stat-icon amber">◷</div><div><span>Frist läuft ab</span><strong id="statDue">0</strong><small>in den nächsten 3 Tagen</small></div></article>
-          <article class="stat-card"><div class="stat-icon blue">◎</div><div><span>In Vorauswahl</span><strong id="statSelection">0</strong><small>Nachweise erst jetzt prüfen</small></div></article>
-          <article class="stat-card"><div class="stat-icon coral">⌫</div><div><span>Löschung prüfen</span><strong id="statDelete">0</strong><small>Datensparsam abschließen</small></div></article>
+          <article class="stat-card"><div class="stat-icon teal">▥</div><div><span>Aktive Objekte</span><strong>2</strong><small>aktuell in Vermietung</small></div></article>
+          <article class="stat-card"><div class="stat-icon amber">♙</div><div><span>Offene Bewerbungen</span><strong id="statTotal">0</strong><small id="statNew">0 neue Anfragen</small></div></article>
+          <article class="stat-card"><div class="stat-icon blue">✓</div><div><span>In Entscheidung</span><strong id="statSelection">0</strong><small>persönlich prüfen</small></div></article>
+          <article class="stat-card"><div class="stat-icon coral">◷</div><div><span>Frist läuft ab</span><strong id="statDue">0</strong><small>in den nächsten 3 Tagen</small><span id="statDelete" hidden>0</span></div></article>
         </div>
 
         <article class="panel process-summary">
           <div class="panel-head">
-            <div><span class="eyebrow">Einheitlicher Ablauf</span><h2>Vermietungsprozess</h2></div>
-            <button class="text-button" data-go="process">Prozess öffnen</button>
+            <div><span class="eyebrow">Fünf klare Phasen</span><h2>Dein Sortierstrom</h2></div>
+            <button class="text-button" data-go="process">Sortierstrom öffnen</button>
           </div>
           <div id="dashboardPipeline" class="pipeline"></div>
         </article>
@@ -352,36 +367,43 @@
       <section id="tenantDashboardView" class="view tenant-view">
         <div class="page-heading tenant-hero">
           <div>
-            <span class="eyebrow">Deine Wohnungssuche</span>
-            <h1>Guten Morgen, Anna.</h1>
-            <p id="tenantIntroText">Du hast heute zwei Aufgaben. Alle Bewerbungen und Freigaben bleiben unter deiner Kontrolle.</p>
+            <span class="role-pill">Mieter</span>
+            <h1>Hallo, Anna!</h1>
+            <p id="tenantIntroText">Finde, bewirb dich und behalte den Überblick – klar sortiert.</p>
           </div>
-          <button class="button primary" data-view="form">Wohnung anfragen</button>
+          <button class="button primary" data-view="form">Neue Anfrage</button>
         </div>
-        <div class="stat-grid tenant-stats">
-          <article class="stat-card"><div class="stat-icon teal">▤</div><div><span>Aktive Bewerbungen</span><strong>3</strong><small>übersichtlich an einem Ort</small></div></article>
-          <article class="stat-card"><div class="stat-icon amber">✓</div><div><span>Offene Aufgaben</span><strong id="tenantTaskStat">2</strong><small id="tenantTaskStatText">eine Frist bis morgen</small></div></article>
-          <article class="stat-card"><div class="stat-icon blue">◷</div><div><span>Besichtigungen</span><strong>1</strong><small>Samstag um 10:00 Uhr</small></div></article>
-          <article class="stat-card"><div class="stat-icon coral">▣</div><div><span>Aktive Freigaben</span><strong id="tenantShareStat">1</strong><small>jederzeit widerrufbar</small></div></article>
-        </div>
-        <div class="tenant-dashboard-grid">
-          <article class="panel tenant-focus-card">
-            <div class="panel-head"><div><span class="eyebrow">Als Nächstes</span><h2 id="tenantFocusTitle">Termin bestätigen</h2></div><span class="badge due" id="tenantFocusBadge">Bis morgen</span></div>
-            <div class="focus-property"><div class="focus-property-image"></div><div><strong>Sonnenallee 142</strong><span>Berlin-Neukölln · 58 m² · 1.150 € warm</span></div></div>
-            <p id="tenantFocusText">Dir wurde ein Besichtigungstermin am Samstag, 28.11., um 10:00 Uhr angeboten.</p>
-            <div class="inline-actions" id="tenantFocusActions"><button class="button primary" data-tenant-action="confirm-viewing">Termin bestätigen</button><button class="button secondary" data-view="tenantApplications">Bewerbung ansehen</button></div>
+        <div class="tenant-quick-grid">
+          <article class="tenant-quick-card profile-card">
+            <div class="profile-ring"><strong>80%</strong></div>
+            <div><span>Bewerbungsprofil</span><h2>80 % vollständig</h2><p>Nur noch eine Angabe fehlt.</p></div>
+            <button class="button primary" data-view="tenantProfile">Angabe ergänzen</button>
           </article>
-          <article class="panel privacy-control-card">
-            <span class="eyebrow">Deine Daten</span><h2>Du entscheidest, was geteilt wird</h2>
-            <p>Basisprofil, Bewerbungsangaben und Nachweise werden getrennt behandelt. Dokumente werden erst in der Vorauswahl freigegeben.</p>
-            <ul><li>Keine öffentliche Bewertung</li><li>Keine automatische Zu- oder Absage</li><li>Freigaben lassen sich widerrufen</li></ul>
-            <button class="text-button" data-view="tenantDocuments">Freigaben verwalten</button>
+          <article class="tenant-quick-card appointment-card">
+            <span class="quick-icon">□</span><div><span>Nächste Besichtigung</span><h2>Sa, 28. Nov. · 10:00 Uhr</h2><p>Sonnenallee 142</p></div>
           </article>
         </div>
+
+        <article class="panel apartment-search-panel">
+          <div><span class="eyebrow">Wohnungssuche</span><h2>Finde dein nächstes Zuhause</h2></div>
+          <div class="search-strip"><label>⌕<input value="Berlin" aria-label="Ort, Stadtteil oder Adresse"></label><button>2–4 Zimmer</button><button>Bis 1.400 €</button><button class="button primary" data-view="form">Suchen</button></div>
+        </article>
+
         <article class="panel tenant-progress-panel">
-          <div class="panel-head"><div><span class="eyebrow">Aktueller Stand</span><h2>Deine Bewerbungen</h2></div><button class="text-button" data-view="tenantApplications">Alle ansehen</button></div>
+          <div class="panel-head"><div><span class="eyebrow">Für dich sortiert</span><h2>Deine Wohnungen</h2></div><button class="text-button" data-view="tenantApplications">Alle ansehen</button></div>
           <div id="tenantDashboardApplications" class="tenant-application-list"></div>
         </article>
+
+        <article class="panel tenant-journey-panel">
+          <div><span class="eyebrow">Dein Bewerbungsweg</span><h2>Von der Suche bis zum Einzug</h2><p>Transparent, verständlich und mit wenigen Klicks.</p></div>
+          <div class="tenant-route"><span class="done">⌕<small>Wohnung finden</small></span><i></i><span class="done">▤<small>Bewerbung</small></span><i></i><span class="active">□<small>Besichtigung</small></span><i></i><span>♙<small>Entscheidung</small></span><i></i><span>⌂<small>Einzug</small></span></div>
+        </article>
+
+        <div class="tenant-runtime-hooks" aria-hidden="true">
+          <span id="tenantTaskStat">2</span><span id="tenantTaskStatText"></span><span id="tenantShareStat">1</span>
+          <span id="tenantFocusTitle">Termin bestätigen</span><span id="tenantFocusBadge">Bis morgen</span>
+          <span id="tenantFocusText"></span><span id="tenantFocusActions"></span>
+        </div>
       </section>
 
       <section id="tenantApplicationsView" class="view tenant-view">
