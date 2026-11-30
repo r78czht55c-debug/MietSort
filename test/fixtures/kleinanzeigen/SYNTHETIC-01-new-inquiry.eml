@@ -1,0 +1,51 @@
+X-MietSort-Fixture: SYNTHETIC - frei erfunden, kein echter Kleinanzeigen-Inhalt
+Message-ID: <synthetic-0001@mail.kleinanzeigen.de>
+Date: Mon, 30 Nov 2026 09:15:00 +0100
+From: Testperson Eins =?UTF-8?Q?=C3=BCber?= Kleinanzeigen <relay-a1b2c3d4@mail.kleinanzeigen.de>
+Reply-To: Testperson Eins =?UTF-8?Q?=C3=BCber?= Kleinanzeigen <relay-a1b2c3d4@mail.kleinanzeigen.de>
+To: vermieter-test@example.org
+Subject: =?UTF-8?Q?Nutzer-Anfrage_zu_deiner_Anzeige_=E2=80=9EHelle_2-Zimmer-Wohnung_mit_Balkon=E2=80=9C?=
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Hallo,
+
+du hast eine neue Nachricht zu deiner Anzeige erhalten.
+
+Anzeige: Helle 2-Zimmer-Wohnung mit Balkon
+Anzeigennummer: 2901234567
+https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-wohnung-mit-balkon/29=
+01234567-203-3331?utm_source=3Demail&utm_medium=3Dnotification
+
+Nachricht von Testperson Eins:
+Guten Tag,
+
+ich interessiere mich f=C3=BCr die Wohnung und w=C3=BCrde gern einen Besichtigung=
+stermin vereinbaren.
+Ich arbeite in Vollzeit und suche ab Januar.
+
+Viele Gr=C3=BC=C3=9Fe
+Testperson Eins
+
+Antworte direkt auf diese E-Mail oder in der App:
+https://www.kleinanzeigen.de/m-nachrichten.html?conversationId=conv-0001&utm_source=3Demail
+
+Sch=C3=BCtze dich vor Betrug: Zahle nie per Vorkasse.
+--b1
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>p{color:#333}</style></head><body>
+<p>Hallo,</p><p>du hast eine neue Nachricht zu deiner Anzeige erhalten.</p>
+<p>Anzeige: Helle 2-Zimmer-Wohnung mit Balkon<br>Anzeigennummer: 2901234567</p>
+<p><a href=3D"https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-wohnung-mit-b=
+alkon/2901234567-203-3331?utm_source=3Demail">Zur Anzeige</a></p>
+<p>Nachricht von Testperson Eins:</p>
+<p>Guten Tag,<br><br>ich interessiere mich f&uuml;r die Wohnung.</p>
+<img src=3D"https://track.example.org/open.gif?id=3D123" width=3D"1" height=3D"1">
+</body></html>
+--b1--

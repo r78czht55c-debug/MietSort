@@ -19,3 +19,8 @@ __pycache__/
 coverage/
 
 # dist/ enthält derzeit den gepflegten Frontend-Code und wird versioniert.
+
+# Lokale Datenbank der API
+data/
+*.sqlite
+*.sqlite-*
