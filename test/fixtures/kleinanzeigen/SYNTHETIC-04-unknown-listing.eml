@@ -1,0 +1,18 @@
+X-MietSort-Fixture: SYNTHETIC - frei erfunden, kein echter Kleinanzeigen-Inhalt
+Message-ID: <synthetic-0004@mail.kleinanzeigen.de>
+Date: Mon, 30 Nov 2026 14:30:00 +0100
+From: Testperson Zwei =?UTF-8?Q?=C3=BCber?= Kleinanzeigen <relay-e5f6a7b8@mail.kleinanzeigen.de>
+To: vermieter-test@example.org
+Subject: =?UTF-8?Q?Nutzer-Anfrage_zu_deiner_Anzeige_=E2=80=9EAltbauwohnung_am_Park=E2=80=9C?=
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Anzeige: Altbauwohnung am Park<br>Anzeigennummer: 2909999999</p>
+<p><a href="https://www.kleinanzeigen.de/s-anzeige/altbauwohnung-am-park/2909999999-203-3331?utm_campaign=x">https://www.kleinanzeigen.de/s-anzeige/altbauwohnung-am-park/2909999999-203-3331?utm_campaign=x</a></p>
+<p>Nachricht von Testperson Zwei:</p>
+<p>Hallo, ist die Wohnung noch verf&uuml;gbar?<br>Gru&szlig;, Testperson Zwei</p>
+<p>Antworte direkt auf diese E-Mail: <a href="https://www.kleinanzeigen.de/m-nachrichten.html?conversationId=conv-0004&amp;utm_source=email">Zur Unterhaltung</a></p>
+<img src="https://track.example.org/p.gif">
+</body></html>
