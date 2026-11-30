@@ -290,13 +290,19 @@ function renderStats() {
   $("#statDue").textContent = due;
   $("#statSelection").textContent = applications.filter(app => app.phase === "selection").length;
   $("#statDelete").textContent = deletion;
+  if ($("#heroApplicationCount")) $("#heroApplicationCount").textContent = applications.length;
   $("#navCount").textContent = applications.length;
 }
 
 function renderDashboardPipeline() {
-  $("#dashboardPipeline").innerHTML = phases.map(phase => {
+  $("#dashboardPipeline").innerHTML = phases.map((phase, index) => {
     const count = applications.filter(app => app.phase === phase.id).length;
-    return `<div class="pipeline-step"><span>${escapeHtml(phase.label)}</span><b>${count}</b><small>${escapeHtml(phase.short)}</small></div>`;
+    return `<div class="pipeline-step" style="--flow-delay:${index * 80}ms">
+      <span class="pipeline-icon">${["✉", "⌕", "☆", "□", "✓"][index]}</span>
+      <strong>${escapeHtml(phase.label)}</strong>
+      <b>${count}</b>
+      <small>${escapeHtml(phase.short)}</small>
+    </div>`;
   }).join("");
 }
 
